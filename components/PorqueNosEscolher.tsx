@@ -1,9 +1,9 @@
 import {
   Award,
   CheckCircle,
-  ChefHat,
   Clock,
   Gift,
+  Heart,
   Shield,
   Star,
   Truck,
@@ -12,92 +12,89 @@ import {
 export const PorqueNosEscolher = () => {
   const features = [
     {
-      icon: <ChefHat className="w-8 h-8 text-orange-500" />,
-      title: "Receitas Artesanais",
+      icon: <Heart className="w-8 h-8 text-pet-primary" />,
+      title: "Cuidado Especializado",
       description:
-        "Cada produto é feito à mão seguindo receitas de família há mais de 20 anos",
-      highlight: "+20 anos de experiência",
-      stats: "100% artesanal",
+        "Atendimento veterinário com carinho e tecnologia de ponta há mais de 10 anos",
+      highlight: "+10 anos de experiência",
+      stats: "100% dedicação",
     },
     {
-      icon: <Shield className="w-8 h-8 text-green-500" />,
-      title: "Ingredientes Premium",
+      icon: <Shield className="w-8 h-8 text-pet-success" />,
+      title: "Produtos Premium",
       description:
-        "Usamos apenas ingredientes selecionados e de primeira qualidade",
+        "Selecionamos apenas os melhores produtos para a saúde e bem-estar do seu pet",
       highlight: "Qualidade garantida",
-      stats: "Ingredientes naturais",
+      stats: "Marcas premium",
     },
     {
-      icon: <Clock className="w-8 h-8 text-blue-500" />,
-      title: "Entrega Rápida",
-      description: "Preparamos e entregamos seus doces em até 24 horas",
-      highlight: "Entrega em 24h",
+      icon: <Clock className="w-8 h-8 text-pet-secondary" />,
+      title: "Atendimento Rápido",
+      description:
+        "Consultas e emergências com agilidade e eficiência para seu pet",
+      highlight: "Emergência 24h",
       stats: "98% no prazo",
     },
   ];
 
   const guarantees = [
     {
-      icon: <CheckCircle className="w-6 h-6 text-green-500" />,
+      icon: <CheckCircle className="w-6 h-6 text-pet-success" />,
       text: "100% Satisfação Garantida",
     },
     {
-      icon: <Truck className="w-6 h-6 text-blue-500" />,
-      text: "Frete Grátis acima de R$ 80",
+      icon: <Truck className="w-6 h-6 text-pet-secondary" />,
+      text: "Entrega Grátis acima de R$ 150",
     },
     {
-      icon: <Gift className="w-6 h-6 text-purple-500" />,
-      text: "Embalagem Gratuita para Presente",
+      icon: <Gift className="w-6 h-6 text-pet-primary" />,
+      text: "Kit Boas Vindas Gratuito",
     },
     {
-      icon: <Star className="w-6 h-6 text-yellow-500" />,
+      icon: <Star className="w-6 h-6 text-pet-accent" />,
       text: "Avaliação 4.9⭐ no Google",
     },
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-pink-900 via-pink-800 to-pink-900 relative overflow-hidden">
+    <section className="py-20 bg-gradient-to-br from-pet-secondary via-pet-secondary to-pet-text-primary relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
-        <div
-          className="absolute inset-0"
-          // style={{
-          //   backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-          // }}
-        />
+        <div className="absolute inset-0" />
       </div>
 
-      {/* Decorative floating elements */}
+      {/* Decorative floating elements com cores do design system */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-20 left-10 w-20 h-20 bg-gradient-to-br from-pink-500/20 to-orange-500/20 rounded-full animate-pulse delay-1000" />
-        <div className="absolute bottom-32 right-16 w-32 h-32 bg-gradient-to-br from-purple-500/20 to-blue-500/20 rounded-full  animate-pulse delay-2000" />
-        <div className="absolute top-1/2 left-1/4 w-24 h-24 bg-gradient-to-br from-green-500/20 to-yellow-500/20 rounded-full animate-pulse delay-3000" />
+        <div className="absolute top-20 left-10 w-20 h-20 bg-pet-primary/20 rounded-full animate-pulse delay-1000" />
+        <div className="absolute bottom-32 right-16 w-32 h-32 bg-pet-accent/20 rounded-full animate-pulse delay-2000" />
+        <div className="absolute top-1/2 left-1/4 w-24 h-24 bg-pet-success/20 rounded-full animate-pulse delay-3000" />
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center mb-20">
-          <div className="inline-flex items-center justify-center p-2 bg-gradient-to-r from-orange-500 to-pink-500 rounded-full mb-6">
-            <Award className="w-6 h-6 text-white mx-2" />
-            <span className="text-white font-bold px-4 py-2">
-              EXCELÊNCIA EM DOCES
+          <div className="inline-flex items-center justify-center p-2 bg-gradient-to-r from-pet-primary to-pet-accent rounded-full mb-6">
+            <Award className="w-6 h-6 text-pet-soft mx-2" />
+            <span className="text-pet-soft font-bold px-4 py-2">
+              EXCELÊNCIA EM CUIDADO PET
             </span>
-            <Award className="w-6 h-6 text-white mx-2" />
+            <Award className="w-6 h-6 text-pet-soft mx-2" />
           </div>
 
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-6">
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-pet-soft mb-6">
             Por Que Somos a
-            <span className="bg-gradient-to-r from-yellow-400 via-pink-400 to-orange-400 bg-clip-text text-transparent block sm:inline sm:ml-4">
+            <span className="bg-gradient-to-r from-pet-accent via-pet-primary to-pet-accent bg-clip-text text-transparent block sm:inline sm:ml-4">
               Escolha Certa?
             </span>
           </h2>
 
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl text-pet-soft/80 max-w-3xl mx-auto leading-relaxed">
             Mais de{" "}
-            <span className="font-bold text-yellow-400">duas décadas</span>{" "}
-            criando momentos doces especiais.
+            <span className="font-bold text-pet-accent">uma década</span>{" "}
+            cuidando da saúde e felicidade do seu pet.
             <br />
-            Conheça os diferenciais que nos tornaram referência na região.
+            Conheça os diferenciais que nos tornaram referência em cuidado
+            animal.
           </p>
         </div>
 
@@ -105,52 +102,50 @@ export const PorqueNosEscolher = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
           {features.map((feature, index) => (
             <div key={index} className="group relative">
-              <div className="bg-white/5 border border-white/10 rounded-2xl p-8 h-full transition-all duration-300 transform">
+              <div className="bg-pet-soft/10 border border-pet-soft/20 rounded-2xl p-8 h-full transition-all duration-300 transform hover:bg-pet-soft/15 hover:border-pet-primary/30">
                 {/* Icon */}
                 <div className="mb-6 relative">
-                  <div className="w-16 h-16 bg-gradient-to-br from-white/10 to-white/5 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 border border-white/20">
+                  <div className="w-16 h-16 bg-pet-soft/10 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 border border-pet-soft/30">
                     {feature.icon}
                   </div>
                   {/* Glow effect */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-2xl transition-opacity duration-300 -z-10" />
+                  <div className="absolute inset-0 bg-pet-primary/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
                 </div>
 
                 {/* Content */}
                 <div className="space-y-4">
-                  <h3 className="text-2xl font-bold text-white group-hover:text-yellow-300 transition-colors duration-300">
+                  <h3 className="text-2xl font-bold text-pet-soft group-hover:text-pet-accent transition-colors duration-300">
                     {feature.title}
                   </h3>
 
-                  <p className="text-gray-300 leading-relaxed text-lg">
+                  <p className="text-pet-soft/80 leading-relaxed text-lg">
                     {feature.description}
                   </p>
 
-                  <div className="pt-4 border-t border-white/10">
+                  <div className="pt-4 border-t border-pet-soft/20">
                     <div className="flex justify-between items-center">
-                      <span className="text-yellow-400 font-bold text-sm bg-yellow-400/10 px-3 py-2 rounded-full">
+                      <span className="text-pet-accent font-bold text-sm bg-pet-accent/20 px-3 py-2 rounded-full">
                         {feature.highlight}
                       </span>
-                      <span className="text-green-400 font-semibold text-sm">
+                      <span className="text-pet-success font-semibold text-sm">
                         {feature.stats}
                       </span>
                     </div>
                   </div>
                 </div>
-
-                {/* Removing hover border effect */}
               </div>
             </div>
           ))}
         </div>
 
         {/* Guarantees Section */}
-        <div className="bg-gradient-to-r from-green-900/50 to-blue-900/50 backdrop-blur-md rounded-3xl p-8 border border-white/10 shadow-2xl">
+        <div className="bg-pet-primary/20 backdrop-blur-md rounded-3xl p-8 border border-pet-soft/20 shadow-2xl">
           <div className="text-center mb-8">
-            <h3 className="text-3xl font-bold text-white mb-4">
+            <h3 className="text-3xl font-bold text-pet-soft mb-4">
               🛡️ Nossas Garantias para Você
             </h3>
-            <p className="text-gray-300 text-lg">
-              Sua satisfação é nossa prioridade número 1
+            <p className="text-pet-soft/80 text-lg">
+              A tranquilidade do seu pet é nossa prioridade número 1
             </p>
           </div>
 
@@ -158,10 +153,10 @@ export const PorqueNosEscolher = () => {
             {guarantees.map((guarantee, index) => (
               <div
                 key={index}
-                className="flex items-center space-x-3 bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10 transition-all duration-300"
+                className="flex items-center space-x-3 bg-pet-soft/10 backdrop-blur-sm rounded-xl p-4 border border-pet-soft/20 transition-all duration-300 hover:bg-pet-soft/15 hover:border-pet-primary/30"
               >
                 {guarantee.icon}
-                <span className="text-white font-semibold">
+                <span className="text-pet-soft font-semibold">
                   {guarantee.text}
                 </span>
               </div>
@@ -172,17 +167,17 @@ export const PorqueNosEscolher = () => {
         {/* Stats Section */}
         <div className="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-8">
           {[
-            { number: "5,247", label: "Clientes Felizes", suffix: "+" },
+            { number: "3,847", label: "Pets Atendidos", suffix: "+" },
             { number: "98", label: "Taxa de Satisfação", suffix: "%" },
-            { number: "24", label: "Horas para Entrega", suffix: "h" },
-            { number: "20", label: "Anos de Experiência", suffix: "+" },
+            { number: "24", label: "Atendimento Emergência", suffix: "h" },
+            { number: "10", label: "Anos de Experiência", suffix: "+" },
           ].map((stat, index) => (
             <div key={index} className="text-center group">
-              <div className="text-4xl lg:text-5xl font-black text-transparent bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text mb-2 group-hover:scale-110 transition-transform duration-300">
+              <div className="text-4xl lg:text-5xl font-black text-transparent bg-gradient-to-r from-pet-accent to-pet-primary bg-clip-text mb-2 group-hover:scale-110 transition-transform duration-300">
                 {stat.number}
                 <span className="text-2xl">{stat.suffix}</span>
               </div>
-              <div className="text-gray-300 font-semibold text-lg">
+              <div className="text-pet-soft/80 font-semibold text-lg">
                 {stat.label}
               </div>
             </div>

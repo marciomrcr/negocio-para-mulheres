@@ -12,9 +12,9 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="bg-[#E84C3D] text-white relative overflow-hidden"
+      className="bg-gradient-to-br from-pet-primary via-pet-primary-dark to-pet-secondary text-pet-soft relative overflow-hidden"
     >
-      {/* Imagem de fundo para dispositivos móveis com overlay escuro */}
+      {/* Imagem de fundo para dispositivos móveis com overlay sutil */}
       <div>
         <Image
           src="/cat-hero.png"
@@ -22,9 +22,9 @@ export function Hero() {
           fill
           sizes="100vw"
           priority
-          className="object-cover opacity-60 lg:hidden"
+          className="object-cover opacity-30 lg:hidden"
         />
-        <div className="absolute inset-0 bg-black opacity-40 md:hidden"></div>
+        <div className="absolute inset-0 bg-pet-primary/20 md:hidden"></div>
       </div>
 
       {/* Container principal com layout responsivo */}
@@ -53,7 +53,7 @@ export function Hero() {
               data-aos-delay="500"
               target="_blank"
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`}
-              className="bg-green-500 px-5 py-2 rounded-md font-semibold flex items-center justify-center w-fit gap-2"
+              className="bg-pet-success hover:bg-pet-success/90 px-6 py-3 rounded-xl font-semibold flex items-center justify-center w-fit gap-3 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
             >
               <WhatsappLogo className="w-5 h-5" />
               Contato via WhatsApp
@@ -62,9 +62,13 @@ export function Hero() {
             {/* Seção de desconto e imagem decorativa */}
             <div className="mt-8">
               {/* Badge de desconto destacado */}
-              <p className="text-sm mb-4">
-                <b className="bg-black text-white px-2 py-1 rounded-md">5%</b>{" "}
-                de desconto na primeira compra.
+              <p className="text-lg mb-4">
+                <b className="bg-pet-accent text-pet-text-primary px-3 py-2 rounded-lg font-bold">
+                  5%
+                </b>{" "}
+                <span className="text-pet-accent font-medium">
+                  de desconto na primeira compra.
+                </span>
               </p>
 
               {/* Imagem do gato (visível apenas em desktop) */}
