@@ -1,39 +1,36 @@
 import { WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
 import { MapPin } from "lucide-react";
 import Image from "next/image";
-import about1Img from "../../../public/about-1.png";
-import about2Img from "../../../public/about-2.png";
 
 export function About() {
   return (
     <section id="about" className="bg-[#FDF6ec] py-16">
       <div className="container px-4 mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div
-            className="relative"
-            data-aos="fade-up-right"
-            data-aos-delay="300"
-          >
+          <div className="relative transition-opacity duration-700">
             <div className="relative w-full h-[400px] rounded-3xl overflow-hidden">
               <Image
-                src={about1Img}
+                src="/about-1.png"
                 alt="Foto do cachorro"
                 fill
                 className="object-cover hover:scale-110 duration-300"
                 priority
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
 
             <div className="absolute w-40 h-40 right-4 -bottom-8 border-4 overflow-hidden rounded-lg border-white">
-              <Image src={about2Img} alt="Foto do cachorro 2" fill priority />
+              <Image
+                src="/about-2.png"
+                alt="Foto do cachorro 2"
+                fill
+                priority
+                sizes="160px"
+              />
             </div>
           </div>
 
-          <div
-            className="space-y-6 mt-10"
-            data-aos="fade-up-left"
-            data-aos-delay="300"
-          >
+          <div className="space-y-6 mt-10 transition-opacity duration-700">
             <h2 className="text-4xl font-bold">SOBRE</h2>
 
             <p className="text-pretty text-justify">

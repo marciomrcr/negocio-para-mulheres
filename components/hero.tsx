@@ -1,8 +1,8 @@
+"use client";
+
 // Importações necessárias para o componente
-import { WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
+import { WhatsappLogo } from "@phosphor-icons/react";
 import Image from "next/image";
-import catImg from "../../../public/cat-hero.png";
-import dogImg from "../../../public/imagem1.jpg";
 
 // Constantes do componente
 const WHATSAPP_NUMBER = "5591988534110";
@@ -17,7 +17,7 @@ export function Hero() {
       {/* Imagem de fundo para dispositivos móveis com overlay escuro */}
       <div>
         <Image
-          src={dogImg}
+          src="/cat-hero.png"
           alt="Foto do cachorro"
           fill
           sizes="100vw"
@@ -71,8 +71,10 @@ export function Hero() {
               <div className="flex mt-4">
                 <div className="w-32 hidden lg:block">
                   <Image
-                    src={catImg}
+                    src="/cat-hero.png"
                     alt="Foto do gato"
+                    width={128}
+                    height={128}
                     className="object-fill"
                   />
                 </div>
@@ -83,7 +85,7 @@ export function Hero() {
           {/* Coluna da imagem principal (visível em tablet/desktop) */}
           <div className="hidden md:block h-full relative">
             <Image
-              src={dogImg}
+              src="/hero-dog.webp"
               alt="Foto do dog"
               className="object-contain"
               fill

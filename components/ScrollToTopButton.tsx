@@ -3,8 +3,11 @@ import { useEffect, useState } from "react";
 
 export function ScrollToTopButton() {
   const [visible, setVisible] = useState(false);
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    setMounted(true);
+
     function handleScroll() {
       const aboutSection = document.getElementById("about");
       if (aboutSection) {
@@ -16,7 +19,8 @@ export function ScrollToTopButton() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  if (!visible) return null;
+  // Não renderizar até que o componente esteja montado no cliente
+  if (!mounted || !visible) return null;
 
   return (
     <button

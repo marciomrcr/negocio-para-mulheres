@@ -4,10 +4,15 @@
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   return (
     <header className="relative top-0 left-0 w-full z-50 bg-[#1E293B] text-[#EFC349] shadow-md pr-4 ">
@@ -28,17 +33,21 @@ export function Header() {
 
         {/* Menu hambúrguer */}
         <button
-          className="md:hidden"
+          className="md:hidden text-white p-2"
           onClick={() => setOpen(!open)}
-          aria-label="Toggle Menu"
+          aria-label="Menu"
         >
-          {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          {mounted && open ? (
+            <X className="w-6 h-6" />
+          ) : (
+            <Menu className="w-6 h-6" />
+          )}
         </button>
 
         {/* Navegação */}
         <nav
           className={`${
-            open ? "block" : "hidden"
+            mounted && open ? "block" : "hidden"
           } absolute top-full z-50 left-0 w-full bg-black/90 md:static md:flex md:items-center md:gap-6 md:bg-transparent md:w-auto p-4 md:p-0`}
         >
           <Link

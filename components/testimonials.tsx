@@ -3,8 +3,6 @@
 import useEmblaCarousel from "embla-carousel-react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
-import tutor1 from "../../../public/tutor1.png";
-import tutor2 from "../../../public/tutor2.png";
 
 const testimonials = [
   {
@@ -12,21 +10,21 @@ const testimonials = [
       "Desde que comecei a levar a Luna para banho e tosa aqui, ela nunca esteve tão feliz! O atendimento é impecável, os profissionais são super cuidadosos e sempre deixam minha peluda linda e cheirosa. Recomendo de olhos fechados!",
     author: "Mariana Souza",
     role: "Tutora da Luna (Golden Retriever)",
-    image: tutor2,
+    image: "/tutor1.png",
   },
   {
     content:
       "O serviço de hotel para pets foi uma experiência incrível! Precisei viajar e fiquei tranquilo sabendo que o Thor estava sendo bem cuidado. Recebi fotos e atualizações diárias, e ele voltou para casa super feliz! Sem dúvida, o melhor petshop da região.",
     author: "Rafael",
     role: "Tutor do Thor (Bulldog Francês)",
-    image: tutor1,
+    image: "/tutor2.png",
   },
   {
     content:
       "Meus gatos nunca gostaram de sair de casa, mas o atendimento nesse petshop fez toda a diferença. A equipe é muito paciente e cuidadosa, e o serviço de banho especializado para felinos foi maravilhoso! Agora sei onde confiar o cuidado deles.",
     author: "Camila Fernandes",
     role: "Tutora da Mel e do Max",
-    image: tutor2,
+    image: "/tutor2.png",
   },
 ];
 
